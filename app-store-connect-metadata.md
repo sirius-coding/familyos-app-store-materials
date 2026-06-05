@@ -10,8 +10,8 @@
 - Keywords（关键字）: 家族树, 家庭相册, 纪念日, 家人协作, 关系记录  
 - Category（分类）: Lifestyle（按账号审核结果可改为 Productivity）  
 - Age Rating（分级）: 4+  
-- App Privacy URL: `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/privacy-policy/`  
-- Support URL: `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support/`  
+- App Privacy URL: `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/privacy-policy.html`  
+- Support URL: `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support.html`  
 - Marketing URL: 暂无  
 - Copyright: © 2026 家脉 FamilyOS  
 - Price Tier（V1）: 免费  
@@ -77,10 +77,10 @@
 
 ## 7) 在“我的”页建议文案（法务入口）
 
-- “用户协议”：打开 `/legal/terms-of-service/`  
-- “隐私政策”：打开 `/legal/privacy-policy/`  
+- “用户协议”：打开 `/legal/terms-of-service.html`  
+- “隐私政策”：打开 `/legal/privacy-policy.html`  
 - “账号与安全”：支持删除账号入口与注销说明  
-- “帮助与反馈”：跳转 `/legal/account-delete-support/` 的联系方式  
+- “帮助与反馈”：跳转 `/legal/account-delete-support.html` 的联系方式  
 
 ## 8) IAP 与 V2 说明占位（V1 先隐藏）
 

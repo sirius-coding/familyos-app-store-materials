@@ -15,10 +15,10 @@
 3. Branch 选 `main`，目录按你仓库结构选择：
    - 若你将文件放在根目录：目录选 `/`
    - 若你使用子目录：目录选 `/docs` 并确保 `docs` 下有 `legal` 文件夹
-4. 保存后将得到类似（优先使用 `.../legal/*.md` 和 `.../legal/*/` 任一可达）：
-   - `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/terms-of-service/`
-   - `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/privacy-policy/`
-   - `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support/`
+4. 保存后将得到类似：
+   - `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/terms-of-service.html`
+   - `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/privacy-policy.html`
+   - `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support.html`
 
 ### 方式 B（根站）
 1. 将上述文件改为 `index.md` 等放在仓库根目录后再发布；  

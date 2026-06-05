@@ -3,8 +3,8 @@
 ## A. 字段快填（替换后直接粘贴）
 
 ### A1. App Store Connect → App Information
-- **Privacy Policy URL**: `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/privacy-policy/`
-- **Support URL**: `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support/`
+- **Privacy Policy URL**: `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/privacy-policy.html`
+- **Support URL**: `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support.html`
 - **Review Contact**: `$APP_REVIEW_CONTACT`
 - **Support Email（可选）**: `$APP_SUPPORT_EMAIL`
 - **电话（可选）**: `$APP_SUPPORT_PHONE`
@@ -66,4 +66,3 @@ FamilyOS V1 不接真实支付、不接 AI 分析能力，不申请相机/麦克
 ```text
 账号删除入口位于「我的 > 账号与安全」，删除前含二次确认；隐私与用户协议页在 App 内均可访问。  
 ```
-

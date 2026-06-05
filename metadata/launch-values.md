@@ -16,6 +16,6 @@
 - APP_REVIEW_CONTACT=review@familyos.app
 
 建议生成链接：
-- https://${GITHUB_USERNAME}.github.io/${REPO_NAME}/legal/terms-of-service/
-- https://${GITHUB_USERNAME}.github.io/${REPO_NAME}/legal/privacy-policy/
-- https://${GITHUB_USERNAME}.github.io/${REPO_NAME}/legal/account-delete-support/
+- https://${GITHUB_USERNAME}.github.io/${REPO_NAME}/legal/terms-of-service.html
+- https://${GITHUB_USERNAME}.github.io/${REPO_NAME}/legal/privacy-policy.html
+- https://${GITHUB_USERNAME}.github.io/${REPO_NAME}/legal/account-delete-support.html

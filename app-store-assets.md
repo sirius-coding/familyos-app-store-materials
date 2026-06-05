@@ -5,11 +5,11 @@
 请将以下链接按 [上架参数](metadata/launch-values.md) 替换：
 
 - 用户协议（Terms of Service）  
-  `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/terms-of-service/`
+  `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/terms-of-service.html`
 - 隐私政策（Privacy Policy）  
-  `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/privacy-policy/`
+  `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/privacy-policy.html`
 - 账号删除与支持说明（Account & Support）  
-  `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support/`
+  `https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support.html`
 
 ## B. App Store Connect 建议填写（V1）
 
@@ -21,7 +21,7 @@
 
 ### 2）隐私说明入口
 - **App 隐私政策 URL**：上方隐私政策链接  
-- **支持 URL**：`https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support/`
+- **支持 URL**：`https://$GITHUB_USERNAME.github.io/$REPO_NAME/legal/account-delete-support.html`
 - **营销 URL**：可留空  
 
 ### 3）App Privacy（Apple）
